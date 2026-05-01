@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="test.CHECKOUTTEST">
+        <methods>
+          <include name="setUp"/>
+          <include name="teardown"/>
+          <include name="checkoutTest"/>
+          <include name="method"/>
+          <include name="checkoutDetails"/>
+          <include name="browserclose"/>
+          <include name="checkoutCompletion"/>
+        </methods>
+      </class> <!-- test.CHECKOUTTEST -->
+      <class name="test.HOMETEST">
+        <methods>
+          <include name="setUp"/>
+          <include name="verifyDropdown"/>
+          <include name="teardown"/>
+          <include name="verifyLinksCount"/>
+          <include name="verifyAddToCart"/>
+          <include name="verifyProductsText"/>
+          <include name="verifyCartNavigation"/>
+          <include name="method"/>
+          <include name="browserclose"/>
+        </methods>
+      </class> <!-- test.HOMETEST -->
+      <class name="test.CARTTEST">
+        <methods>
+          <include name="checkOut"/>
+          <include name="removeTest"/>
+          <include name="setUp"/>
+          <include name="teardown"/>
+          <include name="cartPageTest"/>
+          <include name="method"/>
+          <include name="browserclose"/>
+          <include name="continueShoppingTest"/>
+        </methods>
+      </class> <!-- test.CARTTEST -->
+      <class name="test.LOGINTEST">
+        <methods>
+          <include name="setUp"/>
+          <include name="teardown"/>
+          <include name="loginTest"/>
+          <include name="method"/>
+          <include name="browserclose"/>
+        </methods>
+      </class> <!-- test.LOGINTEST -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
